@@ -1,2 +1,8 @@
 scripts
 .idea
+.tmp/
+.wandb/
+**/__pycache__/
+tea_debug.log
+models/**/checkpoints/
+models/wandb/

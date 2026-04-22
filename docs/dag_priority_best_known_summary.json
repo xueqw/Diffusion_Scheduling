@@ -1,0 +1,234 @@
+{
+  "input_dir": "data\\dag_priority_synth_hard_multi",
+  "output_dir": "data\\dag_priority_synth_hard_best_known",
+  "baseline_ckpt": "models\\dag_priority_hard_multi_first\\0\\checkpoints\\epoch=7-step=320.ckpt",
+  "diffusion_ckpt": "models\\dag_priority_diffusion_refiner_hard_first_e6\\0\\checkpoints\\epoch=4-step=200.ckpt",
+  "params": {
+    "noisy_k": 32,
+    "noisy_std": 0.1,
+    "hybrid_total_k": 32,
+    "hybrid_noisy_k": 16,
+    "inference_diffusion_steps": 20,
+    "refine_start_step": 25,
+    "refine_noise_scale": 1.0,
+    "seed": 0
+  },
+  "splits": {
+    "train": {
+      "input_path": "data\\dag_priority_synth_hard_multi\\train.json",
+      "output_path": "data\\dag_priority_synth_hard_best_known\\train.json",
+      "record_count": 320,
+      "winner_counts": {
+        "noisy_gnn_k32": 77,
+        "heft": 57,
+        "hybrid_k32": 186
+      },
+      "teacher_count_distribution": {
+        "3": 176,
+        "2": 144
+      },
+      "mean_improvement_vs_canonical": 4.01640625,
+      "examples": [
+        {
+          "winner_label": "noisy_gnn_k32",
+          "winner_makespan": 91.75,
+          "canonical_makespan": 92.75,
+          "teacher_count": 3,
+          "source_makespans": {
+            "heft": 92.75,
+            "noisy_gnn_k32": 91.75,
+            "hybrid_k32": 92.75
+          }
+        },
+        {
+          "winner_label": "heft",
+          "winner_makespan": 70.0,
+          "canonical_makespan": 70.0,
+          "teacher_count": 3,
+          "source_makespans": {
+            "heft": 70.0,
+            "noisy_gnn_k32": 70.25,
+            "hybrid_k32": 71.5
+          }
+        },
+        {
+          "winner_label": "hybrid_k32",
+          "winner_makespan": 102.0,
+          "canonical_makespan": 105.5,
+          "teacher_count": 2,
+          "source_makespans": {
+            "heft": 105.5,
+            "noisy_gnn_k32": 102.0,
+            "hybrid_k32": 102.0
+          }
+        },
+        {
+          "winner_label": "noisy_gnn_k32",
+          "winner_makespan": 63.25,
+          "canonical_makespan": 70.75,
+          "teacher_count": 3,
+          "source_makespans": {
+            "heft": 70.75,
+            "noisy_gnn_k32": 63.25,
+            "hybrid_k32": 66.0
+          }
+        },
+        {
+          "winner_label": "noisy_gnn_k32",
+          "winner_makespan": 80.0,
+          "canonical_makespan": 83.25,
+          "teacher_count": 3,
+          "source_makespans": {
+            "heft": 83.25,
+            "noisy_gnn_k32": 80.0,
+            "hybrid_k32": 80.75
+          }
+        }
+      ]
+    },
+    "val": {
+      "input_path": "data\\dag_priority_synth_hard_multi\\val.json",
+      "output_path": "data\\dag_priority_synth_hard_best_known\\val.json",
+      "record_count": 96,
+      "winner_counts": {
+        "hybrid_k32": 63,
+        "noisy_gnn_k32": 20,
+        "heft": 13
+      },
+      "teacher_count_distribution": {
+        "2": 52,
+        "3": 44
+      },
+      "mean_improvement_vs_canonical": 5.002604166666667,
+      "examples": [
+        {
+          "winner_label": "hybrid_k32",
+          "winner_makespan": 73.25,
+          "canonical_makespan": 79.0,
+          "teacher_count": 2,
+          "source_makespans": {
+            "heft": 79.0,
+            "noisy_gnn_k32": 73.25,
+            "hybrid_k32": 73.25
+          }
+        },
+        {
+          "winner_label": "noisy_gnn_k32",
+          "winner_makespan": 122.25,
+          "canonical_makespan": 126.5,
+          "teacher_count": 3,
+          "source_makespans": {
+            "heft": 126.5,
+            "noisy_gnn_k32": 122.25,
+            "hybrid_k32": 126.25
+          }
+        },
+        {
+          "winner_label": "noisy_gnn_k32",
+          "winner_makespan": 104.5,
+          "canonical_makespan": 108.5,
+          "teacher_count": 3,
+          "source_makespans": {
+            "heft": 108.5,
+            "noisy_gnn_k32": 104.5,
+            "hybrid_k32": 107.5
+          }
+        },
+        {
+          "winner_label": "noisy_gnn_k32",
+          "winner_makespan": 68.0,
+          "canonical_makespan": 74.5,
+          "teacher_count": 3,
+          "source_makespans": {
+            "heft": 74.5,
+            "noisy_gnn_k32": 68.0,
+            "hybrid_k32": 68.5
+          }
+        },
+        {
+          "winner_label": "hybrid_k32",
+          "winner_makespan": 102.75,
+          "canonical_makespan": 109.25,
+          "teacher_count": 3,
+          "source_makespans": {
+            "heft": 109.25,
+            "noisy_gnn_k32": 104.5,
+            "hybrid_k32": 102.75
+          }
+        }
+      ]
+    },
+    "test": {
+      "input_path": "data\\dag_priority_synth_hard_multi\\test.json",
+      "output_path": "data\\dag_priority_synth_hard_best_known\\test.json",
+      "record_count": 96,
+      "winner_counts": {
+        "hybrid_k32": 61,
+        "heft": 17,
+        "noisy_gnn_k32": 18
+      },
+      "teacher_count_distribution": {
+        "2": 47,
+        "3": 49
+      },
+      "mean_improvement_vs_canonical": 4.026041666666667,
+      "examples": [
+        {
+          "winner_label": "hybrid_k32",
+          "winner_makespan": 79.25,
+          "canonical_makespan": 84.75,
+          "teacher_count": 2,
+          "source_makespans": {
+            "heft": 84.75,
+            "noisy_gnn_k32": 79.25,
+            "hybrid_k32": 79.25
+          }
+        },
+        {
+          "winner_label": "hybrid_k32",
+          "winner_makespan": 129.5,
+          "canonical_makespan": 139.5,
+          "teacher_count": 2,
+          "source_makespans": {
+            "heft": 139.5,
+            "noisy_gnn_k32": 129.5,
+            "hybrid_k32": 129.5
+          }
+        },
+        {
+          "winner_label": "hybrid_k32",
+          "winner_makespan": 120.25,
+          "canonical_makespan": 124.75,
+          "teacher_count": 3,
+          "source_makespans": {
+            "heft": 124.75,
+            "noisy_gnn_k32": 123.25,
+            "hybrid_k32": 120.25
+          }
+        },
+        {
+          "winner_label": "heft",
+          "winner_makespan": 109.0,
+          "canonical_makespan": 109.0,
+          "teacher_count": 2,
+          "source_makespans": {
+            "heft": 109.0,
+            "noisy_gnn_k32": 109.0,
+            "hybrid_k32": 109.0
+          }
+        },
+        {
+          "winner_label": "noisy_gnn_k32",
+          "winner_makespan": 89.75,
+          "canonical_makespan": 100.5,
+          "teacher_count": 3,
+          "source_makespans": {
+            "heft": 100.5,
+            "noisy_gnn_k32": 89.75,
+            "hybrid_k32": 99.25
+          }
+        }
+      ]
+    }
+  }
+}

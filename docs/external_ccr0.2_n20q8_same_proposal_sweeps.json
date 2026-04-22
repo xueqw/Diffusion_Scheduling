@@ -1,0 +1,917 @@
+{
+  "config": {
+    "tuning_dataset": "E:\\Github Project\\Diffusion Scheduling\\data\\external_ccr0.2_n20q8\\test.json",
+    "evaluation_dataset": "E:\\Github Project\\Diffusion Scheduling\\data\\external_ccr0.2_n20q8\\test.json",
+    "diffusion_ckpt": "E:\\Github Project\\Diffusion Scheduling\\models\\dag_priority_diffusion_refiner_bestknown_random_e6\\0\\checkpoints\\epoch=4-step=200.ckpt",
+    "tuning_seeds": [
+      7
+    ],
+    "evaluation_seeds": [
+      1,
+      7,
+      19,
+      31,
+      42
+    ],
+    "std_values": [
+      0.03,
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.3
+    ],
+    "k_values": [
+      8,
+      16,
+      32
+    ],
+    "inference_diffusion_steps": 20,
+    "refine_start_step": 25,
+    "refine_noise_scale": 1.0
+  },
+  "best_stds": {
+    "8": {
+      "std": "0.1500",
+      "gaussian_makespan_mean": 223.31375549316405
+    },
+    "16": {
+      "std": "0.1000",
+      "gaussian_makespan_mean": 221.1332843017578
+    },
+    "32": {
+      "std": "0.2000",
+      "gaussian_makespan_mean": 219.6098095703125
+    }
+  },
+  "tuning_results": [
+    {
+      "dataset": "E:\\Github Project\\Diffusion Scheduling\\data\\external_ccr0.2_n20q8\\test.json",
+      "seed": 7,
+      "teacher_makespan_mean": 224.18292907714843,
+      "proposal_only": {
+        "makespan_mean": 234.42799865722657,
+        "makespan_std": 46.076984792104234,
+        "gap_mean": 10.245069580078125,
+        "gap_std": 9.595698476756015
+      },
+      "diffusion": {
+        "8": {
+          "makespan_mean": 224.2959490966797,
+          "makespan_std": 43.16944229477663,
+          "gap_mean": 0.11302001953125,
+          "gap_std": 9.176892684303173
+        },
+        "16": {
+          "makespan_mean": 222.061337890625,
+          "makespan_std": 43.54275263285227,
+          "gap_mean": -2.1215911865234376,
+          "gap_std": 8.273177378937893
+        },
+        "32": {
+          "makespan_mean": 220.07283996582032,
+          "makespan_std": 44.880062439060346,
+          "gap_mean": -4.110089111328125,
+          "gap_std": 7.471651106231175
+        }
+      },
+      "no_denoise": {
+        "8": {
+          "makespan_mean": 223.90043212890626,
+          "makespan_std": 44.15930048239108,
+          "gap_mean": -0.2824969482421875,
+          "gap_std": 8.235373615922173
+        },
+        "16": {
+          "makespan_mean": 221.70746459960938,
+          "makespan_std": 43.99005481955904,
+          "gap_mean": -2.4754644775390626,
+          "gap_std": 8.19778671520797
+        },
+        "32": {
+          "makespan_mean": 220.34626831054686,
+          "makespan_std": 44.81556024500963,
+          "gap_mean": -3.8366607666015624,
+          "gap_std": 7.736288733839532
+        }
+      },
+      "gaussian": {
+        "0.0300": {
+          "8": {
+            "makespan_mean": 226.91487060546876,
+            "makespan_std": 45.16517773707316,
+            "gap_mean": 2.7319415283203123,
+            "gap_std": 8.629024358990721
+          },
+          "16": {
+            "makespan_mean": 225.95831787109375,
+            "makespan_std": 44.36937774183847,
+            "gap_mean": 1.7753887939453126,
+            "gap_std": 8.560828378505617
+          },
+          "32": {
+            "makespan_mean": 224.40019958496094,
+            "makespan_std": 43.94241988382254,
+            "gap_mean": 0.2172705078125,
+            "gap_std": 7.943129848044661
+          }
+        },
+        "0.0500": {
+          "8": {
+            "makespan_mean": 224.81283569335938,
+            "makespan_std": 42.764014602702034,
+            "gap_mean": 0.6299066162109375,
+            "gap_std": 8.092860972036005
+          },
+          "16": {
+            "makespan_mean": 223.6438671875,
+            "makespan_std": 43.34268568699478,
+            "gap_mean": -0.5390618896484375,
+            "gap_std": 8.129980731629288
+          },
+          "32": {
+            "makespan_mean": 220.82626098632812,
+            "makespan_std": 45.29031810116171,
+            "gap_mean": -3.3566680908203126,
+            "gap_std": 6.8520621878119155
+          }
+        },
+        "0.1000": {
+          "8": {
+            "makespan_mean": 223.39833984375,
+            "makespan_std": 44.45420819087037,
+            "gap_mean": -0.7845892333984374,
+            "gap_std": 8.598750393956236
+          },
+          "16": {
+            "makespan_mean": 221.1332843017578,
+            "makespan_std": 44.6843175722826,
+            "gap_mean": -3.049644775390625,
+            "gap_std": 7.247704727984751
+          },
+          "32": {
+            "makespan_mean": 220.25910095214843,
+            "makespan_std": 44.921611506186906,
+            "gap_mean": -3.923828125,
+            "gap_std": 6.810337539138104
+          }
+        },
+        "0.1500": {
+          "8": {
+            "makespan_mean": 223.31375549316405,
+            "makespan_std": 44.76068736371189,
+            "gap_mean": -0.869173583984375,
+            "gap_std": 8.194776556806481
+          },
+          "16": {
+            "makespan_mean": 221.33969177246092,
+            "makespan_std": 44.722048971767805,
+            "gap_mean": -2.8432373046875,
+            "gap_std": 6.907954100375717
+          },
+          "32": {
+            "makespan_mean": 219.97959899902344,
+            "makespan_std": 45.093952364000536,
+            "gap_mean": -4.203330078125,
+            "gap_std": 7.612389377469221
+          }
+        },
+        "0.2000": {
+          "8": {
+            "makespan_mean": 223.39283996582031,
+            "makespan_std": 44.66645466527108,
+            "gap_mean": -0.790089111328125,
+            "gap_std": 8.076430353580534
+          },
+          "16": {
+            "makespan_mean": 221.58413146972657,
+            "makespan_std": 44.93891079830354,
+            "gap_mean": -2.598797607421875,
+            "gap_std": 6.970618238345078
+          },
+          "32": {
+            "makespan_mean": 219.6098095703125,
+            "makespan_std": 45.03436905496925,
+            "gap_mean": -4.573119506835938,
+            "gap_std": 7.3441735955669945
+          }
+        },
+        "0.3000": {
+          "8": {
+            "makespan_mean": 223.33683837890624,
+            "makespan_std": 44.48818908294986,
+            "gap_mean": -0.8460906982421875,
+            "gap_std": 8.191616123973544
+          },
+          "16": {
+            "makespan_mean": 221.98798278808593,
+            "makespan_std": 45.40160295250137,
+            "gap_mean": -2.1949462890625,
+            "gap_std": 7.734953477161552
+          },
+          "32": {
+            "makespan_mean": 220.12275756835936,
+            "makespan_std": 44.872504940013016,
+            "gap_mean": -4.060171508789063,
+            "gap_std": 7.543087722182326
+          }
+        }
+      }
+    }
+  ],
+  "evaluation": {
+    "8": {
+      "best_gaussian_std": "0.1500",
+      "gaussian_mean": 223.65470568847658,
+      "gaussian_std": 0.6828908918362299,
+      "diffusion_mean": 223.34780078125,
+      "diffusion_std": 0.6764495456358891,
+      "no_denoise_mean": 223.20501611328126,
+      "no_denoise_std": 0.6860825017695312,
+      "diffusion_minus_gaussian_mean": -0.30690490722655,
+      "diffusion_minus_gaussian_std": 0.847086854493552,
+      "diffusion_minus_no_denoise_mean": 0.14278466796874908,
+      "diffusion_minus_no_denoise_std": 0.22363519188713518,
+      "negative_seed_fraction_vs_gaussian": 0.6,
+      "negative_seed_fraction_vs_no_denoise": 0.4,
+      "per_seed": {
+        "1": {
+          "gaussian": 223.12251831054687,
+          "diffusion": 223.2422540283203,
+          "no_denoise": 222.88311401367187
+        },
+        "7": {
+          "gaussian": 223.31375549316405,
+          "diffusion": 224.2959490966797,
+          "no_denoise": 223.90043212890626
+        },
+        "19": {
+          "gaussian": 224.93454040527342,
+          "diffusion": 223.88006164550782,
+          "no_denoise": 224.04912170410157
+        },
+        "31": {
+          "gaussian": 223.77658874511718,
+          "diffusion": 222.38708435058595,
+          "no_denoise": 222.20091613769532
+        },
+        "42": {
+          "gaussian": 223.12612548828125,
+          "diffusion": 222.93365478515625,
+          "no_denoise": 222.99149658203126
+        }
+      }
+    },
+    "16": {
+      "best_gaussian_std": "0.1000",
+      "gaussian_mean": 221.92951501464842,
+      "gaussian_std": 0.8100407498297517,
+      "diffusion_mean": 221.40933239746096,
+      "diffusion_std": 0.5803924183341441,
+      "no_denoise_mean": 221.42326403808593,
+      "no_denoise_std": 0.2130264209415022,
+      "diffusion_minus_gaussian_mean": -0.5201826171874984,
+      "diffusion_minus_gaussian_std": 0.8342546646332234,
+      "diffusion_minus_no_denoise_mean": -0.013931640624997499,
+      "diffusion_minus_no_denoise_std": 0.5864108360677622,
+      "negative_seed_fraction_vs_gaussian": 0.8,
+      "negative_seed_fraction_vs_no_denoise": 0.4,
+      "per_seed": {
+        "1": {
+          "gaussian": 222.62012390136718,
+          "diffusion": 221.02734558105467,
+          "no_denoise": 221.2213427734375
+        },
+        "7": {
+          "gaussian": 221.1332843017578,
+          "diffusion": 222.061337890625,
+          "no_denoise": 221.70746459960938
+        },
+        "19": {
+          "gaussian": 221.01750366210936,
+          "diffusion": 220.63114318847656,
+          "no_denoise": 221.63788269042968
+        },
+        "31": {
+          "gaussian": 223.07878173828124,
+          "diffusion": 222.09847778320312,
+          "no_denoise": 221.36206115722655
+        },
+        "42": {
+          "gaussian": 221.79788146972658,
+          "diffusion": 221.22835754394532,
+          "no_denoise": 221.18756896972656
+        }
+      }
+    },
+    "32": {
+      "best_gaussian_std": "0.2000",
+      "gaussian_mean": 219.66944372558592,
+      "gaussian_std": 0.2395853208796395,
+      "diffusion_mean": 219.7553804931641,
+      "diffusion_std": 0.3611918768848254,
+      "no_denoise_mean": 219.98243408203126,
+      "no_denoise_std": 0.38739312009569504,
+      "diffusion_minus_gaussian_mean": 0.08593676757813,
+      "diffusion_minus_gaussian_std": 0.5191028564428093,
+      "diffusion_minus_no_denoise_mean": -0.22705358886717592,
+      "diffusion_minus_no_denoise_std": 0.3239651134512116,
+      "negative_seed_fraction_vs_gaussian": 0.4,
+      "negative_seed_fraction_vs_no_denoise": 0.8,
+      "per_seed": {
+        "1": {
+          "gaussian": 220.05044067382812,
+          "diffusion": 219.77212890625,
+          "no_denoise": 219.44714721679688
+        },
+        "7": {
+          "gaussian": 219.6098095703125,
+          "diffusion": 220.07283996582032,
+          "no_denoise": 220.34626831054686
+        },
+        "19": {
+          "gaussian": 219.39333557128907,
+          "diffusion": 219.9327996826172,
+          "no_denoise": 220.43956665039062
+        },
+        "31": {
+          "gaussian": 219.47212951660157,
+          "diffusion": 219.9405194091797,
+          "no_denoise": 220.04168701171875
+        },
+        "42": {
+          "gaussian": 219.82150329589842,
+          "diffusion": 219.05861450195312,
+          "no_denoise": 219.63750122070311
+        }
+      }
+    }
+  },
+  "evaluation_seed_results": [
+    {
+      "dataset": "E:\\Github Project\\Diffusion Scheduling\\data\\external_ccr0.2_n20q8\\test.json",
+      "seed": 1,
+      "teacher_makespan_mean": 224.18292907714843,
+      "proposal_only": {
+        "makespan_mean": 234.42799865722657,
+        "makespan_std": 46.076984792104234,
+        "gap_mean": 10.245069580078125,
+        "gap_std": 9.595698476756015
+      },
+      "diffusion": {
+        "8": {
+          "makespan_mean": 223.2422540283203,
+          "makespan_std": 44.7249047472781,
+          "gap_mean": -0.940675048828125,
+          "gap_std": 7.970063531525098
+        },
+        "16": {
+          "makespan_mean": 221.02734558105467,
+          "makespan_std": 44.51392677600542,
+          "gap_mean": -3.15558349609375,
+          "gap_std": 7.25630852392919
+        },
+        "32": {
+          "makespan_mean": 219.77212890625,
+          "makespan_std": 44.763640084164514,
+          "gap_mean": -4.410800170898438,
+          "gap_std": 7.67574974172255
+        }
+      },
+      "no_denoise": {
+        "8": {
+          "makespan_mean": 222.88311401367187,
+          "makespan_std": 44.745129054917896,
+          "gap_mean": -1.2998150634765624,
+          "gap_std": 7.6500359744639965
+        },
+        "16": {
+          "makespan_mean": 221.2213427734375,
+          "makespan_std": 45.15040684215869,
+          "gap_mean": -2.9615863037109373,
+          "gap_std": 6.966996401236306
+        },
+        "32": {
+          "makespan_mean": 219.44714721679688,
+          "makespan_std": 45.22931101774057,
+          "gap_mean": -4.735781860351563,
+          "gap_std": 7.6215150101287295
+        }
+      },
+      "gaussian": {
+        "0.1000": {
+          "8": {
+            "makespan_mean": 224.6842071533203,
+            "makespan_std": 44.845477674329864,
+            "gap_mean": 0.501278076171875,
+            "gap_std": 7.7322694741108915
+          },
+          "16": {
+            "makespan_mean": 222.62012390136718,
+            "makespan_std": 45.73253449013205,
+            "gap_mean": -1.56280517578125,
+            "gap_std": 7.354245178006306
+          },
+          "32": {
+            "makespan_mean": 220.1438330078125,
+            "makespan_std": 45.225917765263816,
+            "gap_mean": -4.039096069335938,
+            "gap_std": 6.708336899309063
+          }
+        },
+        "0.1500": {
+          "8": {
+            "makespan_mean": 223.12251831054687,
+            "makespan_std": 45.24192797756939,
+            "gap_mean": -1.0604107666015625,
+            "gap_std": 5.943465553966985
+          },
+          "16": {
+            "makespan_mean": 221.35098693847655,
+            "makespan_std": 45.15134726934416,
+            "gap_mean": -2.831942138671875,
+            "gap_std": 6.8845724620758375
+          },
+          "32": {
+            "makespan_mean": 220.186142578125,
+            "makespan_std": 45.02287988441703,
+            "gap_mean": -3.9967864990234374,
+            "gap_std": 6.276026295307074
+          }
+        },
+        "0.2000": {
+          "8": {
+            "makespan_mean": 223.31498901367186,
+            "makespan_std": 44.981212634396734,
+            "gap_mean": -0.8679400634765625,
+            "gap_std": 6.21440714787989
+          },
+          "16": {
+            "makespan_mean": 222.0711346435547,
+            "makespan_std": 44.663243708112056,
+            "gap_mean": -2.11179443359375,
+            "gap_std": 7.403132523342848
+          },
+          "32": {
+            "makespan_mean": 220.05044067382812,
+            "makespan_std": 45.307554752634225,
+            "gap_mean": -4.132488403320313,
+            "gap_std": 7.219158481017886
+          }
+        }
+      }
+    },
+    {
+      "dataset": "E:\\Github Project\\Diffusion Scheduling\\data\\external_ccr0.2_n20q8\\test.json",
+      "seed": 7,
+      "teacher_makespan_mean": 224.18292907714843,
+      "proposal_only": {
+        "makespan_mean": 234.42799865722657,
+        "makespan_std": 46.076984792104234,
+        "gap_mean": 10.245069580078125,
+        "gap_std": 9.595698476756015
+      },
+      "diffusion": {
+        "8": {
+          "makespan_mean": 224.2959490966797,
+          "makespan_std": 43.16944229477663,
+          "gap_mean": 0.11302001953125,
+          "gap_std": 9.176892684303173
+        },
+        "16": {
+          "makespan_mean": 222.061337890625,
+          "makespan_std": 43.54275263285227,
+          "gap_mean": -2.1215911865234376,
+          "gap_std": 8.273177378937893
+        },
+        "32": {
+          "makespan_mean": 220.07283996582032,
+          "makespan_std": 44.880062439060346,
+          "gap_mean": -4.110089111328125,
+          "gap_std": 7.471651106231175
+        }
+      },
+      "no_denoise": {
+        "8": {
+          "makespan_mean": 223.90043212890626,
+          "makespan_std": 44.15930048239108,
+          "gap_mean": -0.2824969482421875,
+          "gap_std": 8.235373615922173
+        },
+        "16": {
+          "makespan_mean": 221.70746459960938,
+          "makespan_std": 43.99005481955904,
+          "gap_mean": -2.4754644775390626,
+          "gap_std": 8.19778671520797
+        },
+        "32": {
+          "makespan_mean": 220.34626831054686,
+          "makespan_std": 44.81556024500963,
+          "gap_mean": -3.8366607666015624,
+          "gap_std": 7.736288733839532
+        }
+      },
+      "gaussian": {
+        "0.1000": {
+          "8": {
+            "makespan_mean": 223.39833984375,
+            "makespan_std": 44.45420819087037,
+            "gap_mean": -0.7845892333984374,
+            "gap_std": 8.598750393956236
+          },
+          "16": {
+            "makespan_mean": 221.1332843017578,
+            "makespan_std": 44.6843175722826,
+            "gap_mean": -3.049644775390625,
+            "gap_std": 7.247704727984751
+          },
+          "32": {
+            "makespan_mean": 220.25910095214843,
+            "makespan_std": 44.921611506186906,
+            "gap_mean": -3.923828125,
+            "gap_std": 6.810337539138104
+          }
+        },
+        "0.1500": {
+          "8": {
+            "makespan_mean": 223.31375549316405,
+            "makespan_std": 44.76068736371189,
+            "gap_mean": -0.869173583984375,
+            "gap_std": 8.194776556806481
+          },
+          "16": {
+            "makespan_mean": 221.33969177246092,
+            "makespan_std": 44.722048971767805,
+            "gap_mean": -2.8432373046875,
+            "gap_std": 6.907954100375717
+          },
+          "32": {
+            "makespan_mean": 219.97959899902344,
+            "makespan_std": 45.093952364000536,
+            "gap_mean": -4.203330078125,
+            "gap_std": 7.612389377469221
+          }
+        },
+        "0.2000": {
+          "8": {
+            "makespan_mean": 223.39283996582031,
+            "makespan_std": 44.66645466527108,
+            "gap_mean": -0.790089111328125,
+            "gap_std": 8.076430353580534
+          },
+          "16": {
+            "makespan_mean": 221.58413146972657,
+            "makespan_std": 44.93891079830354,
+            "gap_mean": -2.598797607421875,
+            "gap_std": 6.970618238345078
+          },
+          "32": {
+            "makespan_mean": 219.6098095703125,
+            "makespan_std": 45.03436905496925,
+            "gap_mean": -4.573119506835938,
+            "gap_std": 7.3441735955669945
+          }
+        }
+      }
+    },
+    {
+      "dataset": "E:\\Github Project\\Diffusion Scheduling\\data\\external_ccr0.2_n20q8\\test.json",
+      "seed": 19,
+      "teacher_makespan_mean": 224.18292907714843,
+      "proposal_only": {
+        "makespan_mean": 234.42799865722657,
+        "makespan_std": 46.076984792104234,
+        "gap_mean": 10.245069580078125,
+        "gap_std": 9.595698476756015
+      },
+      "diffusion": {
+        "8": {
+          "makespan_mean": 223.88006164550782,
+          "makespan_std": 45.246292139909265,
+          "gap_mean": -0.302867431640625,
+          "gap_std": 8.174076967686105
+        },
+        "16": {
+          "makespan_mean": 220.63114318847656,
+          "makespan_std": 44.55685061169559,
+          "gap_mean": -3.551785888671875,
+          "gap_std": 8.12385924126326
+        },
+        "32": {
+          "makespan_mean": 219.9327996826172,
+          "makespan_std": 45.10808000622936,
+          "gap_mean": -4.25012939453125,
+          "gap_std": 7.3896322996255455
+        }
+      },
+      "no_denoise": {
+        "8": {
+          "makespan_mean": 224.04912170410157,
+          "makespan_std": 45.28726016902819,
+          "gap_mean": -0.133807373046875,
+          "gap_std": 7.9803110330857
+        },
+        "16": {
+          "makespan_mean": 221.63788269042968,
+          "makespan_std": 44.77976006731497,
+          "gap_mean": -2.54504638671875,
+          "gap_std": 8.687796332295061
+        },
+        "32": {
+          "makespan_mean": 220.43956665039062,
+          "makespan_std": 45.7437535407155,
+          "gap_mean": -3.7433624267578125,
+          "gap_std": 7.750296475621749
+        }
+      },
+      "gaussian": {
+        "0.1000": {
+          "8": {
+            "makespan_mean": 224.10878479003907,
+            "makespan_std": 45.01670232014466,
+            "gap_mean": -0.074144287109375,
+            "gap_std": 8.175152492624449
+          },
+          "16": {
+            "makespan_mean": 221.01750366210936,
+            "makespan_std": 45.40174319501511,
+            "gap_mean": -3.1654254150390626,
+            "gap_std": 6.808363750288257
+          },
+          "32": {
+            "makespan_mean": 219.66979736328125,
+            "makespan_std": 45.367217784221566,
+            "gap_mean": -4.513131713867187,
+            "gap_std": 6.568287618874963
+          }
+        },
+        "0.1500": {
+          "8": {
+            "makespan_mean": 224.93454040527342,
+            "makespan_std": 43.47432769685028,
+            "gap_mean": 0.751611328125,
+            "gap_std": 7.870851357613444
+          },
+          "16": {
+            "makespan_mean": 222.1621124267578,
+            "makespan_std": 44.77110219237958,
+            "gap_mean": -2.020816650390625,
+            "gap_std": 6.842942018716486
+          },
+          "32": {
+            "makespan_mean": 219.76850646972656,
+            "makespan_std": 45.25974349567485,
+            "gap_mean": -4.414422607421875,
+            "gap_std": 6.217875409698822
+          }
+        },
+        "0.2000": {
+          "8": {
+            "makespan_mean": 224.755068359375,
+            "makespan_std": 44.28625770615034,
+            "gap_mean": 0.5721392822265625,
+            "gap_std": 7.596769405619959
+          },
+          "16": {
+            "makespan_mean": 222.76437072753907,
+            "makespan_std": 45.06176054097493,
+            "gap_mean": -1.418558349609375,
+            "gap_std": 6.934468044239343
+          },
+          "32": {
+            "makespan_mean": 219.39333557128907,
+            "makespan_std": 45.43204639050113,
+            "gap_mean": -4.789593505859375,
+            "gap_std": 7.248401286233256
+          }
+        }
+      }
+    },
+    {
+      "dataset": "E:\\Github Project\\Diffusion Scheduling\\data\\external_ccr0.2_n20q8\\test.json",
+      "seed": 31,
+      "teacher_makespan_mean": 224.18292907714843,
+      "proposal_only": {
+        "makespan_mean": 234.42799865722657,
+        "makespan_std": 46.076984792104234,
+        "gap_mean": 10.245069580078125,
+        "gap_std": 9.595698476756015
+      },
+      "diffusion": {
+        "8": {
+          "makespan_mean": 222.38708435058595,
+          "makespan_std": 45.090676344372305,
+          "gap_mean": -1.7958447265625,
+          "gap_std": 8.523752413292035
+        },
+        "16": {
+          "makespan_mean": 222.09847778320312,
+          "makespan_std": 45.03653446000927,
+          "gap_mean": -2.0844512939453126,
+          "gap_std": 8.629321442217213
+        },
+        "32": {
+          "makespan_mean": 219.9405194091797,
+          "makespan_std": 45.27172872435103,
+          "gap_mean": -4.24240966796875,
+          "gap_std": 7.458452459732859
+        }
+      },
+      "no_denoise": {
+        "8": {
+          "makespan_mean": 222.20091613769532,
+          "makespan_std": 45.57367637706705,
+          "gap_mean": -1.982012939453125,
+          "gap_std": 8.67588459898208
+        },
+        "16": {
+          "makespan_mean": 221.36206115722655,
+          "makespan_std": 45.722849340490335,
+          "gap_mean": -2.820867919921875,
+          "gap_std": 7.781201669143617
+        },
+        "32": {
+          "makespan_mean": 220.04168701171875,
+          "makespan_std": 45.58094157163849,
+          "gap_mean": -4.1412420654296875,
+          "gap_std": 7.370446038602117
+        }
+      },
+      "gaussian": {
+        "0.1000": {
+          "8": {
+            "makespan_mean": 223.60688537597656,
+            "makespan_std": 44.23904952001287,
+            "gap_mean": -0.576043701171875,
+            "gap_std": 8.334393747122549
+          },
+          "16": {
+            "makespan_mean": 223.07878173828124,
+            "makespan_std": 44.0152309634112,
+            "gap_mean": -1.1041473388671874,
+            "gap_std": 8.284705842644774
+          },
+          "32": {
+            "makespan_mean": 220.2330615234375,
+            "makespan_std": 45.66844358472299,
+            "gap_mean": -3.9498675537109373,
+            "gap_std": 6.913411893269381
+          }
+        },
+        "0.1500": {
+          "8": {
+            "makespan_mean": 223.77658874511718,
+            "makespan_std": 45.174225454253445,
+            "gap_mean": -0.40634033203125,
+            "gap_std": 7.152756747916459
+          },
+          "16": {
+            "makespan_mean": 222.63495361328125,
+            "makespan_std": 44.21746804448211,
+            "gap_mean": -1.5479754638671874,
+            "gap_std": 7.792267986773546
+          },
+          "32": {
+            "makespan_mean": 220.02296875,
+            "makespan_std": 45.57531904856259,
+            "gap_mean": -4.159960327148437,
+            "gap_std": 7.206732929781266
+          }
+        },
+        "0.2000": {
+          "8": {
+            "makespan_mean": 222.75546997070313,
+            "makespan_std": 44.315241094091625,
+            "gap_mean": -1.4274591064453126,
+            "gap_std": 6.872887463282616
+          },
+          "16": {
+            "makespan_mean": 221.3957385253906,
+            "makespan_std": 44.311660323061844,
+            "gap_mean": -2.7871905517578126,
+            "gap_std": 7.636834625702507
+          },
+          "32": {
+            "makespan_mean": 219.47212951660157,
+            "makespan_std": 45.3043072338319,
+            "gap_mean": -4.710799560546875,
+            "gap_std": 6.552814085662438
+          }
+        }
+      }
+    },
+    {
+      "dataset": "E:\\Github Project\\Diffusion Scheduling\\data\\external_ccr0.2_n20q8\\test.json",
+      "seed": 42,
+      "teacher_makespan_mean": 224.18292907714843,
+      "proposal_only": {
+        "makespan_mean": 234.42799865722657,
+        "makespan_std": 46.076984792104234,
+        "gap_mean": 10.245069580078125,
+        "gap_std": 9.595698476756015
+      },
+      "diffusion": {
+        "8": {
+          "makespan_mean": 222.93365478515625,
+          "makespan_std": 45.021869714099516,
+          "gap_mean": -1.2492742919921875,
+          "gap_std": 8.35057502422001
+        },
+        "16": {
+          "makespan_mean": 221.22835754394532,
+          "makespan_std": 44.72220877508561,
+          "gap_mean": -2.954571533203125,
+          "gap_std": 7.718568114692515
+        },
+        "32": {
+          "makespan_mean": 219.05861450195312,
+          "makespan_std": 45.80416551396539,
+          "gap_mean": -5.124314575195313,
+          "gap_std": 7.19294285677502
+        }
+      },
+      "no_denoise": {
+        "8": {
+          "makespan_mean": 222.99149658203126,
+          "makespan_std": 45.65778667516907,
+          "gap_mean": -1.1914324951171875,
+          "gap_std": 8.778104670244813
+        },
+        "16": {
+          "makespan_mean": 221.18756896972656,
+          "makespan_std": 45.37279171917922,
+          "gap_mean": -2.995360107421875,
+          "gap_std": 8.219173586376597
+        },
+        "32": {
+          "makespan_mean": 219.63750122070311,
+          "makespan_std": 45.25024211309036,
+          "gap_mean": -4.545427856445312,
+          "gap_std": 7.498715842900767
+        }
+      },
+      "gaussian": {
+        "0.1000": {
+          "8": {
+            "makespan_mean": 225.06394714355469,
+            "makespan_std": 44.46426864058853,
+            "gap_mean": 0.88101806640625,
+            "gap_std": 7.567980324832905
+          },
+          "16": {
+            "makespan_mean": 221.79788146972658,
+            "makespan_std": 44.393928353365446,
+            "gap_mean": -2.385047607421875,
+            "gap_std": 7.301982787221193
+          },
+          "32": {
+            "makespan_mean": 219.8338330078125,
+            "makespan_std": 45.323161312646405,
+            "gap_mean": -4.349096069335937,
+            "gap_std": 6.896328076290419
+          }
+        },
+        "0.1500": {
+          "8": {
+            "makespan_mean": 223.12612548828125,
+            "makespan_std": 45.12978561226453,
+            "gap_mean": -1.0568035888671874,
+            "gap_std": 6.791283787727924
+          },
+          "16": {
+            "makespan_mean": 220.95758422851563,
+            "makespan_std": 45.62520127612828,
+            "gap_mean": -3.2253448486328127,
+            "gap_std": 6.346884296385248
+          },
+          "32": {
+            "makespan_mean": 219.78375244140625,
+            "makespan_std": 45.43892334030051,
+            "gap_mean": -4.3991766357421875,
+            "gap_std": 6.666505321285271
+          }
+        },
+        "0.2000": {
+          "8": {
+            "makespan_mean": 223.2482647705078,
+            "makespan_std": 44.41858688047688,
+            "gap_mean": -0.934664306640625,
+            "gap_std": 6.627420865878694
+          },
+          "16": {
+            "makespan_mean": 220.90112243652345,
+            "makespan_std": 46.03128289905527,
+            "gap_mean": -3.281806640625,
+            "gap_std": 5.867370338791314
+          },
+          "32": {
+            "makespan_mean": 219.82150329589842,
+            "makespan_std": 45.94782965097726,
+            "gap_mean": -4.36142578125,
+            "gap_std": 5.773248472742348
+          }
+        }
+      }
+    }
+  ]
+}

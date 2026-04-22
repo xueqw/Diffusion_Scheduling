@@ -1,0 +1,361 @@
+{
+  "config": {
+    "tuning_dataset": "E:\\Github Project\\Diffusion Scheduling\\data\\dag_priority_synth_ood_harder_fixeddim\\val.json",
+    "evaluation_dataset": "E:\\Github Project\\Diffusion Scheduling\\data\\dag_priority_synth_ood_harder_fixeddim\\test.json",
+    "diffusion_ckpt": "E:\\Github Project\\Diffusion Scheduling\\models\\dag_priority_diffusion_refiner_bestknown_random_e6\\0\\checkpoints\\epoch=4-step=200.ckpt",
+    "tuning_seeds": [
+      7
+    ],
+    "evaluation_seeds": [
+      7
+    ],
+    "std_values": [
+      0.03,
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.3
+    ],
+    "k_values": [
+      8,
+      16,
+      32
+    ],
+    "inference_diffusion_steps": 20,
+    "refine_start_step": 25,
+    "refine_noise_scale": 1.0
+  },
+  "best_stds": {
+    "8": {
+      "std": "0.1000",
+      "gaussian_makespan_mean": 176.7734375
+    },
+    "16": {
+      "std": "0.1000",
+      "gaussian_makespan_mean": 174.8046875
+    },
+    "32": {
+      "std": "0.1000",
+      "gaussian_makespan_mean": 173.47265625
+    }
+  },
+  "tuning_results": [
+    {
+      "dataset": "E:\\Github Project\\Diffusion Scheduling\\data\\dag_priority_synth_ood_harder_fixeddim\\val.json",
+      "seed": 7,
+      "teacher_makespan_mean": 179.20703125,
+      "proposal_only": {
+        "makespan_mean": 185.234375,
+        "makespan_std": 48.89804993156041,
+        "gap_mean": 6.02734375,
+        "gap_std": 11.049437661339871
+      },
+      "diffusion": {
+        "8": {
+          "makespan_mean": 178.296875,
+          "makespan_std": 47.55015598275546,
+          "gap_mean": -0.91015625,
+          "gap_std": 9.419308542195969
+        },
+        "16": {
+          "makespan_mean": 176.07421875,
+          "makespan_std": 47.392614627857874,
+          "gap_mean": -3.1328125,
+          "gap_std": 9.424967750069161
+        },
+        "32": {
+          "makespan_mean": 174.265625,
+          "makespan_std": 46.831372927070746,
+          "gap_mean": -4.94140625,
+          "gap_std": 9.399732188204137
+        }
+      },
+      "no_denoise": {
+        "8": {
+          "makespan_mean": 178.91015625,
+          "makespan_std": 46.94505946090692,
+          "gap_mean": -0.296875,
+          "gap_std": 9.685571884735305
+        },
+        "16": {
+          "makespan_mean": 176.6796875,
+          "makespan_std": 46.92313088874552,
+          "gap_mean": -2.52734375,
+          "gap_std": 8.874682783448428
+        },
+        "32": {
+          "makespan_mean": 174.94140625,
+          "makespan_std": 46.87630711068184,
+          "gap_mean": -4.265625,
+          "gap_std": 9.329355027780592
+        }
+      },
+      "gaussian": {
+        "0.0300": {
+          "8": {
+            "makespan_mean": 179.17578125,
+            "makespan_std": 49.06669328592103,
+            "gap_mean": -0.03125,
+            "gap_std": 9.5521287712478
+          },
+          "16": {
+            "makespan_mean": 177.79296875,
+            "makespan_std": 49.398106829857596,
+            "gap_mean": -1.4140625,
+            "gap_std": 9.01314347889202
+          },
+          "32": {
+            "makespan_mean": 175.9609375,
+            "makespan_std": 49.26840191487942,
+            "gap_mean": -3.24609375,
+            "gap_std": 9.324917495812548
+          }
+        },
+        "0.0500": {
+          "8": {
+            "makespan_mean": 177.94140625,
+            "makespan_std": 48.8425152232659,
+            "gap_mean": -1.265625,
+            "gap_std": 9.030209174452994
+          },
+          "16": {
+            "makespan_mean": 176.234375,
+            "makespan_std": 49.08001031081162,
+            "gap_mean": -2.97265625,
+            "gap_std": 8.580400675774758
+          },
+          "32": {
+            "makespan_mean": 174.91796875,
+            "makespan_std": 48.47740402044568,
+            "gap_mean": -4.2890625,
+            "gap_std": 8.07910339215273
+          }
+        },
+        "0.1000": {
+          "8": {
+            "makespan_mean": 176.7734375,
+            "makespan_std": 48.2179240602869,
+            "gap_mean": -2.43359375,
+            "gap_std": 10.143332380064303
+          },
+          "16": {
+            "makespan_mean": 174.8046875,
+            "makespan_std": 47.812468724458725,
+            "gap_mean": -4.40234375,
+            "gap_std": 9.073658775231518
+          },
+          "32": {
+            "makespan_mean": 173.47265625,
+            "makespan_std": 47.27273174232515,
+            "gap_mean": -5.734375,
+            "gap_std": 8.660803743554926
+          }
+        },
+        "0.1500": {
+          "8": {
+            "makespan_mean": 176.97265625,
+            "makespan_std": 47.714382928597495,
+            "gap_mean": -2.234375,
+            "gap_std": 9.76639996925044
+          },
+          "16": {
+            "makespan_mean": 175.17578125,
+            "makespan_std": 47.92685833006007,
+            "gap_mean": -4.03125,
+            "gap_std": 8.877145427303757
+          },
+          "32": {
+            "makespan_mean": 173.73046875,
+            "makespan_std": 47.08737939424717,
+            "gap_mean": -5.4765625,
+            "gap_std": 8.84300115535409
+          }
+        },
+        "0.2000": {
+          "8": {
+            "makespan_mean": 178.15625,
+            "makespan_std": 48.581831335773046,
+            "gap_mean": -1.05078125,
+            "gap_std": 10.671788495943332
+          },
+          "16": {
+            "makespan_mean": 176.05078125,
+            "makespan_std": 48.486148547313476,
+            "gap_mean": -3.15625,
+            "gap_std": 10.350262300420217
+          },
+          "32": {
+            "makespan_mean": 174.3125,
+            "makespan_std": 47.32913346977737,
+            "gap_mean": -4.89453125,
+            "gap_std": 9.495147268751204
+          }
+        },
+        "0.3000": {
+          "8": {
+            "makespan_mean": 178.56640625,
+            "makespan_std": 47.74239636342588,
+            "gap_mean": -0.640625,
+            "gap_std": 11.003095711406631
+          },
+          "16": {
+            "makespan_mean": 176.71875,
+            "makespan_std": 47.07981296758198,
+            "gap_mean": -2.48828125,
+            "gap_std": 10.434358592333236
+          },
+          "32": {
+            "makespan_mean": 175.4375,
+            "makespan_std": 46.75802070233512,
+            "gap_mean": -3.76953125,
+            "gap_std": 10.057675928999375
+          }
+        }
+      }
+    }
+  ],
+  "evaluation": {
+    "8": {
+      "best_gaussian_std": "0.1000",
+      "gaussian_mean": 172.609375,
+      "gaussian_std": 0.0,
+      "diffusion_mean": 172.859375,
+      "diffusion_std": 0.0,
+      "no_denoise_mean": 174.53125,
+      "no_denoise_std": 0.0,
+      "diffusion_minus_gaussian_mean": 0.25,
+      "diffusion_minus_gaussian_std": 0.0,
+      "diffusion_minus_no_denoise_mean": -1.671875,
+      "diffusion_minus_no_denoise_std": 0.0,
+      "negative_seed_fraction_vs_gaussian": 0.0,
+      "negative_seed_fraction_vs_no_denoise": 1.0,
+      "per_seed": {
+        "7": {
+          "gaussian": 172.609375,
+          "diffusion": 172.859375,
+          "no_denoise": 174.53125
+        }
+      }
+    },
+    "16": {
+      "best_gaussian_std": "0.1000",
+      "gaussian_mean": 170.72265625,
+      "gaussian_std": 0.0,
+      "diffusion_mean": 170.83984375,
+      "diffusion_std": 0.0,
+      "no_denoise_mean": 172.12109375,
+      "no_denoise_std": 0.0,
+      "diffusion_minus_gaussian_mean": 0.1171875,
+      "diffusion_minus_gaussian_std": 0.0,
+      "diffusion_minus_no_denoise_mean": -1.28125,
+      "diffusion_minus_no_denoise_std": 0.0,
+      "negative_seed_fraction_vs_gaussian": 0.0,
+      "negative_seed_fraction_vs_no_denoise": 1.0,
+      "per_seed": {
+        "7": {
+          "gaussian": 170.72265625,
+          "diffusion": 170.83984375,
+          "no_denoise": 172.12109375
+        }
+      }
+    },
+    "32": {
+      "best_gaussian_std": "0.1000",
+      "gaussian_mean": 169.01171875,
+      "gaussian_std": 0.0,
+      "diffusion_mean": 169.41015625,
+      "diffusion_std": 0.0,
+      "no_denoise_mean": 170.26953125,
+      "no_denoise_std": 0.0,
+      "diffusion_minus_gaussian_mean": 0.3984375,
+      "diffusion_minus_gaussian_std": 0.0,
+      "diffusion_minus_no_denoise_mean": -0.859375,
+      "diffusion_minus_no_denoise_std": 0.0,
+      "negative_seed_fraction_vs_gaussian": 0.0,
+      "negative_seed_fraction_vs_no_denoise": 1.0,
+      "per_seed": {
+        "7": {
+          "gaussian": 169.01171875,
+          "diffusion": 169.41015625,
+          "no_denoise": 170.26953125
+        }
+      }
+    }
+  },
+  "evaluation_seed_results": [
+    {
+      "dataset": "E:\\Github Project\\Diffusion Scheduling\\data\\dag_priority_synth_ood_harder_fixeddim\\test.json",
+      "seed": 7,
+      "teacher_makespan_mean": 174.19921875,
+      "proposal_only": {
+        "makespan_mean": 180.6796875,
+        "makespan_std": 45.8835880234136,
+        "gap_mean": 6.48046875,
+        "gap_std": 10.942793780281772
+      },
+      "diffusion": {
+        "8": {
+          "makespan_mean": 172.859375,
+          "makespan_std": 43.10909749820071,
+          "gap_mean": -1.33984375,
+          "gap_std": 8.504062355021036
+        },
+        "16": {
+          "makespan_mean": 170.83984375,
+          "makespan_std": 42.65427804937139,
+          "gap_mean": -3.359375,
+          "gap_std": 7.848650734959162
+        },
+        "32": {
+          "makespan_mean": 169.41015625,
+          "makespan_std": 42.67847102507406,
+          "gap_mean": -4.7890625,
+          "gap_std": 7.376088207586305
+        }
+      },
+      "no_denoise": {
+        "8": {
+          "makespan_mean": 174.53125,
+          "makespan_std": 43.36776101336683,
+          "gap_mean": 0.33203125,
+          "gap_std": 8.826679050555958
+        },
+        "16": {
+          "makespan_mean": 172.12109375,
+          "makespan_std": 42.83835880074318,
+          "gap_mean": -2.078125,
+          "gap_std": 7.598426415013506
+        },
+        "32": {
+          "makespan_mean": 170.26953125,
+          "makespan_std": 42.261446874992025,
+          "gap_mean": -3.9296875,
+          "gap_std": 7.080931252479701
+        }
+      },
+      "gaussian": {
+        "0.1000": {
+          "8": {
+            "makespan_mean": 172.609375,
+            "makespan_std": 44.6104640847792,
+            "gap_mean": -1.58984375,
+            "gap_std": 8.520238679936492
+          },
+          "16": {
+            "makespan_mean": 170.72265625,
+            "makespan_std": 43.807799257173784,
+            "gap_mean": -3.4765625,
+            "gap_std": 7.895028938109964
+          },
+          "32": {
+            "makespan_mean": 169.01171875,
+            "makespan_std": 43.6691089170411,
+            "gap_mean": -5.1875,
+            "gap_std": 7.483445271063323
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "config": {
+    "dataset": "E:\\Github Project\\Diffusion Scheduling\\data\\dag_priority_synth_hard_multi\\test.json",
+    "diffusion_ckpt": "E:\\Github Project\\Diffusion Scheduling\\models\\dag_priority_diffusion_refiner_bestknown_random_e6\\0\\checkpoints\\epoch=4-step=200.ckpt",
+    "seed": 7,
+    "top_fraction": 0.25,
+    "k_values": [
+      8,
+      16,
+      32
+    ],
+    "best_stds": {
+      "8": 0.05,
+      "16": 0.1,
+      "32": 0.1
+    }
+  },
+  "subsets": {
+    "proposal_gap_top25": {
+      "size": 24,
+      "proposal_gap": {
+        "mean": 8.677083333333334,
+        "std": 2.8398936000706474
+      },
+      "proposal_ready_set_error": {
+        "mean": 0.3734782124607105,
+        "std": 0.09973182850302723
+      },
+      "communication_ratio": {
+        "mean": 1.1612781112392743,
+        "std": 0.4856525853316017
+      },
+      "k_metrics": {
+        "8": {
+          "gaussian": {
+            "mean": 100.42708333333333,
+            "std": 22.582196984786982
+          },
+          "no_denoise": {
+            "mean": 101.10416666666667,
+            "std": 22.777675092925726
+          },
+          "diffusion": {
+            "mean": 99.91666666666667,
+            "std": 22.91409076432132
+          },
+          "diffusion_minus_gaussian_mean": -0.5104166666666666,
+          "diffusion_minus_no_denoise_mean": -1.1875
+        },
+        "16": {
+          "gaussian": {
+            "mean": 98.95833333333333,
+            "std": 22.13943345907679
+          },
+          "no_denoise": {
+            "mean": 99.53125,
+            "std": 22.616286593312203
+          },
+          "diffusion": {
+            "mean": 98.3125,
+            "std": 22.26687679229697
+          },
+          "diffusion_minus_gaussian_mean": -0.6458333333333334,
+          "diffusion_minus_no_denoise_mean": -1.21875
+        },
+        "32": {
+          "gaussian": {
+            "mean": 98.08333333333333,
+            "std": 21.873412640819346
+          },
+          "no_denoise": {
+            "mean": 98.92708333333333,
+            "std": 22.322270172626308
+          },
+          "diffusion": {
+            "mean": 97.32291666666667,
+            "std": 22.08700588565719
+          },
+          "diffusion_minus_gaussian_mean": -0.7604166666666666,
+          "diffusion_minus_no_denoise_mean": -1.6041666666666667
+        }
+      }
+    },
+    "ready_set_error_top25": {
+      "size": 24,
+      "proposal_gap": {
+        "mean": 1.78125,
+        "std": 6.555576705180102
+      },
+      "proposal_ready_set_error": {
+        "mean": 0.5050033464849969,
+        "std": 0.049635533289780646
+      },
+      "communication_ratio": {
+        "mean": 0.8488946196933588,
+        "std": 0.39455415167356317
+      },
+      "k_metrics": {
+        "8": {
+          "gaussian": {
+            "mean": 93.02083333333333,
+            "std": 26.010806715137118
+          },
+          "no_denoise": {
+            "mean": 94.26041666666667,
+            "std": 27.122837775444065
+          },
+          "diffusion": {
+            "mean": 93.07291666666667,
+            "std": 26.844214845283187
+          },
+          "diffusion_minus_gaussian_mean": 0.052083333333333336,
+          "diffusion_minus_no_denoise_mean": -1.1875
+        },
+        "16": {
+          "gaussian": {
+            "mean": 92.07291666666667,
+            "std": 26.298118513049353
+          },
+          "no_denoise": {
+            "mean": 92.88541666666667,
+            "std": 26.91218156324484
+          },
+          "diffusion": {
+            "mean": 91.29166666666667,
+            "std": 25.904337903567853
+          },
+          "diffusion_minus_gaussian_mean": -0.78125,
+          "diffusion_minus_no_denoise_mean": -1.59375
+        },
+        "32": {
+          "gaussian": {
+            "mean": 91.42708333333333,
+            "std": 26.038481055156083
+          },
+          "no_denoise": {
+            "mean": 92.35416666666667,
+            "std": 26.471478034019096
+          },
+          "diffusion": {
+            "mean": 90.66666666666667,
+            "std": 26.00377242931409
+          },
+          "diffusion_minus_gaussian_mean": -0.7604166666666666,
+          "diffusion_minus_no_denoise_mean": -1.6875
+        }
+      }
+    },
+    "communication_ratio_top25": {
+      "size": 24,
+      "proposal_gap": {
+        "mean": 2.875,
+        "std": 5.256939857623127
+      },
+      "proposal_ready_set_error": {
+        "mean": 0.353192634204001,
+        "std": 0.0684344413258452
+      },
+      "communication_ratio": {
+        "mean": 1.841947317123413,
+        "std": 0.3330398085253983
+      },
+      "k_metrics": {
+        "8": {
+          "gaussian": {
+            "mean": 89.71875,
+            "std": 21.447769952549844
+          },
+          "no_denoise": {
+            "mean": 92.41666666666667,
+            "std": 22.940782765391614
+          },
+          "diffusion": {
+            "mean": 91.30208333333333,
+            "std": 21.994314981218565
+          },
+          "diffusion_minus_gaussian_mean": 1.5833333333333333,
+          "diffusion_minus_no_denoise_mean": -1.1145833333333333
+        },
+        "16": {
+          "gaussian": {
+            "mean": 89.45833333333333,
+            "std": 21.713650980175785
+          },
+          "no_denoise": {
+            "mean": 91.38541666666667,
+            "std": 22.15534397144525
+          },
+          "diffusion": {
+            "mean": 89.42708333333333,
+            "std": 21.442568541565215
+          },
+          "diffusion_minus_gaussian_mean": -0.03125,
+          "diffusion_minus_no_denoise_mean": -1.9583333333333333
+        },
+        "32": {
+          "gaussian": {
+            "mean": 88.57291666666667,
+            "std": 21.492183555726847
+          },
+          "no_denoise": {
+            "mean": 90.83333333333333,
+            "std": 21.749720624003942
+          },
+          "diffusion": {
+            "mean": 88.9375,
+            "std": 21.298626960831694
+          },
+          "diffusion_minus_gaussian_mean": 0.3645833333333333,
+          "diffusion_minus_no_denoise_mean": -1.8958333333333333
+        }
+      }
+    }
+  }
+}

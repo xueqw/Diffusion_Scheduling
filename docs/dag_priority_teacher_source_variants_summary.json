@@ -1,0 +1,266 @@
+{
+  "input_dir": "E:\\Github Project\\Diffusion Scheduling\\data\\dag_priority_synth_hard_best_known_sourcefull",
+  "output_root": "E:\\Github Project\\Diffusion Scheduling\\data\\dag_priority_synth_hard_source_variants",
+  "variants": {
+    "all": {
+      "train": {
+        "variant": "all",
+        "record_count": 320,
+        "teacher_count_distribution": {
+          "3": 320
+        },
+        "winner_label_counts": {
+          "noisy_gnn_k32": 77,
+          "heft": 57,
+          "hybrid_k32": 186
+        },
+        "mean_teacher_makespan": 91.05625
+      },
+      "val": {
+        "variant": "all",
+        "record_count": 96,
+        "teacher_count_distribution": {
+          "3": 96
+        },
+        "winner_label_counts": {
+          "hybrid_k32": 63,
+          "noisy_gnn_k32": 20,
+          "heft": 13
+        },
+        "mean_teacher_makespan": 92.97135416666667
+      },
+      "test": {
+        "variant": "all",
+        "record_count": 96,
+        "teacher_count_distribution": {
+          "3": 96
+        },
+        "winner_label_counts": {
+          "hybrid_k32": 61,
+          "heft": 17,
+          "noisy_gnn_k32": 18
+        },
+        "mean_teacher_makespan": 86.9140625
+      }
+    },
+    "remove_heft": {
+      "train": {
+        "variant": "remove_heft",
+        "record_count": 320,
+        "teacher_count_distribution": {
+          "2": 320
+        },
+        "winner_label_counts": {
+          "noisy_gnn_k32": 85,
+          "hybrid_k32": 235
+        },
+        "mean_teacher_makespan": 91.1640625
+      },
+      "val": {
+        "variant": "remove_heft",
+        "record_count": 96,
+        "teacher_count_distribution": {
+          "2": 96
+        },
+        "winner_label_counts": {
+          "hybrid_k32": 72,
+          "noisy_gnn_k32": 24
+        },
+        "mean_teacher_makespan": 93.06770833333333
+      },
+      "test": {
+        "variant": "remove_heft",
+        "record_count": 96,
+        "teacher_count_distribution": {
+          "2": 96
+        },
+        "winner_label_counts": {
+          "hybrid_k32": 78,
+          "noisy_gnn_k32": 18
+        },
+        "mean_teacher_makespan": 87.04166666666667
+      }
+    },
+    "remove_noisy_gnn": {
+      "train": {
+        "variant": "remove_noisy_gnn",
+        "record_count": 320,
+        "teacher_count_distribution": {
+          "2": 320
+        },
+        "winner_label_counts": {
+          "heft": 74,
+          "hybrid_k32": 246
+        },
+        "mean_teacher_makespan": 91.4421875
+      },
+      "val": {
+        "variant": "remove_noisy_gnn",
+        "record_count": 96,
+        "teacher_count_distribution": {
+          "2": 96
+        },
+        "winner_label_counts": {
+          "hybrid_k32": 80,
+          "heft": 16
+        },
+        "mean_teacher_makespan": 93.29166666666667
+      },
+      "test": {
+        "variant": "remove_noisy_gnn",
+        "record_count": 96,
+        "teacher_count_distribution": {
+          "2": 96
+        },
+        "winner_label_counts": {
+          "hybrid_k32": 78,
+          "heft": 18
+        },
+        "mean_teacher_makespan": 87.30729166666667
+      }
+    },
+    "remove_hybrid": {
+      "train": {
+        "variant": "remove_hybrid",
+        "record_count": 320,
+        "teacher_count_distribution": {
+          "2": 320
+        },
+        "winner_label_counts": {
+          "noisy_gnn_k32": 254,
+          "heft": 66
+        },
+        "mean_teacher_makespan": 91.42734375
+      },
+      "val": {
+        "variant": "remove_hybrid",
+        "record_count": 96,
+        "teacher_count_distribution": {
+          "2": 96
+        },
+        "winner_label_counts": {
+          "noisy_gnn_k32": 81,
+          "heft": 15
+        },
+        "mean_teacher_makespan": 93.27083333333333
+      },
+      "test": {
+        "variant": "remove_hybrid",
+        "record_count": 96,
+        "teacher_count_distribution": {
+          "2": 96
+        },
+        "winner_label_counts": {
+          "noisy_gnn_k32": 75,
+          "heft": 21
+        },
+        "mean_teacher_makespan": 87.28125
+      }
+    },
+    "only_heft": {
+      "train": {
+        "variant": "only_heft",
+        "record_count": 320,
+        "teacher_count_distribution": {
+          "1": 320
+        },
+        "winner_label_counts": {
+          "heft": 320
+        },
+        "mean_teacher_makespan": 95.07265625
+      },
+      "val": {
+        "variant": "only_heft",
+        "record_count": 96,
+        "teacher_count_distribution": {
+          "1": 96
+        },
+        "winner_label_counts": {
+          "heft": 96
+        },
+        "mean_teacher_makespan": 97.97395833333333
+      },
+      "test": {
+        "variant": "only_heft",
+        "record_count": 96,
+        "teacher_count_distribution": {
+          "1": 96
+        },
+        "winner_label_counts": {
+          "heft": 96
+        },
+        "mean_teacher_makespan": 90.94010416666667
+      }
+    },
+    "only_noisy_gnn": {
+      "train": {
+        "variant": "only_noisy_gnn",
+        "record_count": 320,
+        "teacher_count_distribution": {
+          "1": 320
+        },
+        "winner_label_counts": {
+          "noisy_gnn_k32": 320
+        },
+        "mean_teacher_makespan": 91.5625
+      },
+      "val": {
+        "variant": "only_noisy_gnn",
+        "record_count": 96,
+        "teacher_count_distribution": {
+          "1": 96
+        },
+        "winner_label_counts": {
+          "noisy_gnn_k32": 96
+        },
+        "mean_teacher_makespan": 93.41666666666667
+      },
+      "test": {
+        "variant": "only_noisy_gnn",
+        "record_count": 96,
+        "teacher_count_distribution": {
+          "1": 96
+        },
+        "winner_label_counts": {
+          "noisy_gnn_k32": 96
+        },
+        "mean_teacher_makespan": 87.47135416666667
+      }
+    },
+    "only_hybrid": {
+      "train": {
+        "variant": "only_hybrid",
+        "record_count": 320,
+        "teacher_count_distribution": {
+          "1": 320
+        },
+        "winner_label_counts": {
+          "hybrid_k32": 320
+        },
+        "mean_teacher_makespan": 91.6203125
+      },
+      "val": {
+        "variant": "only_hybrid",
+        "record_count": 96,
+        "teacher_count_distribution": {
+          "1": 96
+        },
+        "winner_label_counts": {
+          "hybrid_k32": 96
+        },
+        "mean_teacher_makespan": 93.45572916666667
+      },
+      "test": {
+        "variant": "only_hybrid",
+        "record_count": 96,
+        "teacher_count_distribution": {
+          "1": 96
+        },
+        "winner_label_counts": {
+          "hybrid_k32": 96
+        },
+        "mean_teacher_makespan": 87.4375
+      }
+    }
+  }
+}
